@@ -13,7 +13,7 @@ import pythoncom
 import win32com.client
 from docx.enum.text import WD_PARAGRAPH_ALIGNMENT
 
-app = Flask(__name__)
+app = Flask(__name__) 
 app.secret_key = "your_secret_key"
 
 # app.config['SQLALCHEMY_DATABASE_URI'] = 'postgresql://postgres:harshu7564@localhost/KITE_STAFF'
